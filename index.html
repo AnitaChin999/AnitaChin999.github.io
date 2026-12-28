@@ -18,7 +18,7 @@
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
         
-        html { scroll-behavior: smooth; } /* 點擊導航時平滑捲動 */
+        html { scroll-behavior: smooth; scroll-padding-top: 90px; } /* 點擊導航時平滑捲動，並避開固定導覽列 */
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -189,6 +189,7 @@
             margin-bottom: 10px;
             font-weight: bold;
         }
+        .project-grid + h2 { margin-top: 50px; }
 
         /* 手機版 RWD */
         @media (max-width: 768px) {
@@ -225,7 +226,11 @@
     <main>
         <header class="profile-header">
             <h1>秦慧馨 (Hui-Hsin Chin)</h1>
-            <div class="subtitle"></div>
+            <div class="subtitle">國立勤益科技大學 資訊工程系 副教授</div>
+            <div class="contact-info">
+                <span>Email: hhchin@ncut.edu.tw</span> |
+                <span>411030 臺中市太平區坪林里中山路二段57號</span>
+            </div>
         </header>
 
         <section id="education">
@@ -233,7 +238,7 @@
             
             <div class="timeline-item">
                 <span class="time-period">2013 - 2019</span>
-                <div class="item-title">工業工程與管理系 博士 (Ph.D.)</div>
+                <div class="item-title">工業工程與管理學系 博士 (Ph.D.)</div>
                 <div class="item-org">國立交通大學</div>
             </div>
 
@@ -257,16 +262,24 @@
             <div class="timeline-item">
                 <span class="time-period">2024/08 - 2026/07</span>
                 <div class="item-title">圖書館副館長</div>
+                <div class="item-org">僑光科技大學 圖書館</div>
             </div>
 
             <div class="timeline-item">
                 <span class="time-period">2023/08 - 2024/07</span>
                 <div class="item-title">圖書館館長</div>
+                <div class="item-org">僑光科技大學 圖書館</div>
             </div>
 
             <div class="timeline-item">
                 <span class="time-period">2019/08 - 2025/01</span>
                 <div class="item-title">助理教授</div>
+                <div class="item-org">僑光科技大學 資訊科技系</div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="time-period">2019/02 - 2019/07</span>
+                <div class="item-title">講師</div>
                 <div class="item-org">僑光科技大學 資訊科技系</div>
             </div>
 
@@ -276,93 +289,112 @@
             <h2>期刊論文 Journal Papers</h2>
             <div class="paper-list">
                 <div class="paper-item">
-                    <div class="paper-title">Foundation Model Based Mobility Management for 6G Mobile Network</div>
-                    <div class="paper-authors">S.-Y. Lien, Y.-H. Huang, C.-C. Tseng, Y. Cao, <span class="highlight-me"> H.-H. Chin</span>,D. J. Deng*</div>
-                    <div class="paper-venue">IEEE Internet of Things Journal. (Accepted) (DOI: 10.1109/JIOT.2026.3675014)</div>
+                    <div class="paper-title">Nailfold Capillaroscopy with Computer Vision and Generative AI for CKD Assessment: A Pilot Study</div>
+                    <div class="paper-authors">Y.-T. Cheng, T.-M. Yu, C.-W. Ting, Y.-W. Chuang, and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">Mobile Networks and Applications. (in Revision) (通訊作者) (IF=1.7, Rank=189/266, 71.05%; JCR 2025, Computer Science, Information Systems)</div>
+                </div>
+
+                <div class="paper-item">
+                    <div class="paper-title">Hybrid RAG for Academic Library Book Recommendation</div>
+                    <div class="paper-authors"><span class="highlight-me">H.-H. Chin</span>, R.-C. Chang, W.-C. Su, and C.-K. Tsung*</div>
+                    <div class="paper-venue">Mobile Networks and Applications. (in Revision) (第一作者) (IF=1.7, Rank=189/266, 71.05%; JCR 2025, Computer Science, Information Systems)</div>
+                </div>
+
+                <div class="paper-item">
+                    <div class="paper-title">Two-Timescale Reliability–Airtime Scheduling for Time-Critical IoT Using Dynamic Subband Operation in Emerging IEEE 802.11bn WLANs</div>
+                    <div class="paper-authors">J.-E. Huang and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">IEEE Internet of Things Journal (Early Access). DOI: 10.1109/JIOT.2026.3759393 (通訊作者) (IF=8.7, Rank=16/266, 6.02%; JCR 2025, Computer Science, Information Systems)</div>
+                </div>
+
+                <div class="paper-item">
+                    <div class="paper-title">Unavailability-Triggered Prioritized EDCA for Tail-Latency Control in Wi-Fi 8 WLANs</div>
+                    <div class="paper-authors">J.-E. Huang, H.-C. Yen, F. Wang, and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">Journal of Network and Computer Applications, Vol. 255, pp. 104568, Nov. 2026. DOI: 10.1016/j.jnca.2026.104568 (通訊作者) (IF=7.7, Rank=5/128, 3.91%; JCR 2025, Computer Science, Software Engineering)</div>
+                </div>
+
+                <div class="paper-item">
+                    <div class="paper-title">Foundation Model Based Mobility Management for 6G Mobile Networks</div>
+                    <div class="paper-authors">S.-Y. Lien, Y.-H. Huang, C.-C. Tseng, Y. Cao, <span class="highlight-me">H.-H. Chin</span>, and D.-J. Deng*</div>
+                    <div class="paper-venue">IEEE Internet of Things Journal, Vol. 13, Issue 11, pp. 24185–24204, Jun. 2026. DOI: 10.1109/JIOT.2026.3675014 (IF=8.7, Rank=16/266, 6.02%; JCR 2025, Computer Science, Information Systems)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Forensic Analysis of ChatGPT Residues in Windows Volatile Memory: Risks and Enterprise Security Implications</div>
-                    <div class="paper-authors">H.-C. Chu, W.-H. Chen, H.-Y. Hsu,<span class="highlight-me"> H.-H. Chin*</div>
-                    <div class="paper-venue">Journal of Internet Technology (Accepted) (通訊作者)</div>
+                    <div class="paper-authors">H.-C. Chu, W.-H. Chen, H.-Y. Hsu, and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">Journal of Internet Technology (Accepted) (通訊作者) (IF=1.2, Rank=216/266, 81.20%; JCR 2025, Computer Science, Information Systems)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Private 5G and AIoT in Intelligent Healthcare: A Case Study of EECP Therapy</div>
-                    <div class="paper-authors">Y.-T. Cheng, J.-E. Huang, <span class="highlight-me"> H.-H. Chin*</div>
-                    <div class="paper-venue">Mobile Networks and Applications, vol. 30, pp. 586-596, January 2026.(通訊作者)</div>
+                    <div class="paper-authors">Y.-T. Cheng, J.-E. Huang, and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">Mobile Networks and Applications, Vol. 30, pp. 586–596, Jan. 2026. (通訊作者) (IF=1.7, Rank=189/266, 71.05%; JCR 2025, Computer Science, Information Systems)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Development Status of 5G Private Networks in Taiwan: Law and Practice</div>
-                    <div class="paper-authors"><span class="highlight-me">H.-H. Chin*</span>, H.-C. Lin, Y.-C. Cheng, C.-Y. Tsai</div>
-                    <div class="paper-venue">Wireless Networks, vol. 30, pp. 6833-6850, Nov. 2024. (第一作者) (通訊作者)</div>
+                    <div class="paper-authors"><span class="highlight-me">H.-H. Chin*</span>, H.-C. Lin, Y.-C. Cheng, and C.-Y. Tsai</div>
+                    <div class="paper-venue">Wireless Networks, Vol. 30, pp. 6833–6850, Nov. 2024. (第一作者) (通訊作者) (IF=2.5, Rank=204/369, 55.28%; JCR 2025, Engineering, Electrical &amp; Electronic)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">A one-stage memetic algorithm for jointly detecting hierarchical and overlapping community structures in dynamic social networks</div>
-                    <div class="paper-authors">C.-C. Lin, <span class="highlight-me"> H.-H. Chin*</span>, Z.-Y. A. Chen, and J.-C. Wu</div>
-                    <div class="paper-venue">Wireless Networks, vol. 30, pp. 6739-6759, Nov. 2024. (通訊作者)</div>
+                    <div class="paper-authors">C.-C. Lin, <span class="highlight-me">H.-H. Chin*</span>, Z.-Y. A. Chen, and J.-C. Wu</div>
+                    <div class="paper-venue">Wireless Networks, Vol. 30, pp. 6739–6759, Nov. 2024. (通訊作者) (IF=2.5, Rank=204/369, 55.28%; JCR 2025, Engineering, Electrical &amp; Electronic)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">5G Metaverse in Education</div>
-                    <div class="paper-authors">J.-E. Huang, L.-W. Chang,<span class="highlight-me"> H.-H. Chin*</span></div>
-                    <div class="paper-venue">Mobile Networks and Applications, vol. 29, pp. 947-960, June 2024. (通訊作者)</div>
+                    <div class="paper-authors">J.-E. Huang, L.-W. Chang, and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">Mobile Networks and Applications, Vol. 29, pp. 947–960, Jun. 2024. (通訊作者) (IF=1.7, Rank=189/266, 71.05%; JCR 2025, Computer Science, Information Systems)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Distributed Flexible Job Shop Scheduling through Deploying Fog and Edge Computing in Smart Factories Using Dual Deep Q Networks</div>
-                    <div class="paper-authors">C.-C. Lin, Y.-C. Peng, Z.-Y. A. Chen, Y.-H. Fan,<span class="highlight-me"> H.-H. Chin*</span></div>
-                    <div class="paper-venue">Mobile Networks and Applications, vol. 29, pp. 886-904, June 2024. (通訊作者)</div>
+                    <div class="paper-authors">C.-C. Lin, Y.-C. Peng, Z.-Y. A. Chen, Y.-H. Fan, and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">Mobile Networks and Applications, Vol. 29, pp. 886–904, Jun. 2024. (通訊作者) (IF=1.7, Rank=189/266, 71.05%; JCR 2025, Computer Science, Information Systems)</div>
                 </div>
-          
+
                 <div class="paper-item">
                     <div class="paper-title">Dynamic energy-efficient surveillance routing in uncertain group-based industrial wireless sensor networks</div>
-                    <div class="paper-authors">C, C. Lin,<span class="highlight-me"> H.-H. Chin*</span>, W. X. Lin, and K. W. Lu</div>
-                    <div class="paper-venue">Wireless Networks, Vol. 28, Issue 6, pp. 2597-2608, May. 2022. (通訊作者)</div>
+                    <div class="paper-authors">C.-C. Lin, <span class="highlight-me">H.-H. Chin*</span>, W.-X. Lin, and K.-W. Lu</div>
+                    <div class="paper-venue">Wireless Networks, Vol. 28, Issue 6, pp. 2597–2608, May 2022. (通訊作者) (IF=2.5, Rank=204/369, 55.28%; JCR 2025, Engineering, Electrical &amp; Electronic)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Machine Learning Based Prediction and Modeling in Healthcare Secured Internet of Things</div>
-                    <div class="paper-authors">C.E. Aitzaouiat, A. Latif, A. Benslimane, <span class="highlight-me"> H.-H. Chin*</span></div>
-                    <div class="paper-venue">Mobile Networks and Applications, Vol. 27, Issue 1, pp. 84-95, Feb. 2022. (通訊作者)</div>
+                    <div class="paper-authors">C. E. Aitzaouiat, A. Latif, A. Benslimane, and <span class="highlight-me">H.-H. Chin*</span></div>
+                    <div class="paper-venue">Mobile Networks and Applications, Vol. 27, Issue 1, pp. 84–95, Feb. 2022. (通訊作者) (IF=1.7, Rank=189/266, 71.05%; JCR 2025, Computer Science, Information Systems)</div>
                 </div>
 
                 <div class="paper-item">
-                    <div class="paper-title">Multi-Objective Wireless Sensor Network Deployment Problem with Coopera-tive Distance-Based Sensing Coverage</div>
-                    <div class="paper-authors">S. C. Wang, Han C. W. Hsiao, C. C. Lin*,  <span class="highlight-me"> H.-H. Chin</span></div>
-                    <div class="paper-venue">Mobile Networks and Applications, Vol. 27, Issue 1, pp. 3-14, Feb. 2022. </div>
+                    <div class="paper-title">Multi-Objective Wireless Sensor Network Deployment Problem with Cooperative Distance-Based Sensing Coverage</div>
+                    <div class="paper-authors">S.-C. Wang, H. C.-W. Hsiao, C.-C. Lin*, and <span class="highlight-me">H.-H. Chin</span></div>
+                    <div class="paper-venue">Mobile Networks and Applications, Vol. 27, Issue 1, pp. 3–14, Feb. 2022. (IF=1.7, Rank=189/266, 71.05%; JCR 2025, Computer Science, Information Systems)</div>
                 </div>
- 
+
                 <div class="paper-item">
-                    <div class="paper-title">Balancing Latency and Cost in Software-Defined Vehicular Networks Using Ge-netic Algorithm</div>
-                    <div class="paper-authors">C. C. Lin*,<span class="highlight-me"> H.-H. Chin</span>,W. B. Chen</div>
-                    <div class="paper-venue">Journal of Network and Computer Applications, Vol. 116, pp. 35-41, Aug. 2018. </div>
+                    <div class="paper-title">Balancing Latency and Cost in Software-Defined Vehicular Networks Using Genetic Algorithm</div>
+                    <div class="paper-authors">C.-C. Lin*, <span class="highlight-me">H.-H. Chin</span>, and W.-B. Chen</div>
+                    <div class="paper-venue">Journal of Network and Computer Applications, Vol. 116, pp. 35–41, Aug. 2018. (IF=7.7, Rank=5/128, 3.91%; JCR 2025, Computer Science, Software Engineering)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Adaptive Router Node Placement with Gateway Positions and QoS Constraints in Dynamic Wireless Mesh Networks</div>
-                    <div class="paper-authors">C. C. Lin*, T. H. Chen, <span class="highlight-me"> H.-H. Chin</span></div>
-                    <div class="paper-venue">Journal of Network and Computer Applications, vol. 74, pp.149-164, Oct. 2016. </div>
+                    <div class="paper-authors">C.-C. Lin*, T.-H. Chen, and <span class="highlight-me">H.-H. Chin</span></div>
+                    <div class="paper-venue">Journal of Network and Computer Applications, Vol. 74, pp. 149–164, Oct. 2016. (IF=7.7, Rank=5/128, 3.91%; JCR 2025, Computer Science, Software Engineering)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Dynamic Multiservice Load Balancing in Cloud-based Multimedia System</div>
-                    <div class="paper-authors">C. C. Lin, <span class="highlight-me"> H.-H. Chin</span>,D. J. Deng*</div>
-                    <div class="paper-venue">IEEE Systems Journal, Vol. 8, No. 1, pp. 225-234, Mar. 2014. </div>
+                    <div class="paper-authors">C.-C. Lin, <span class="highlight-me">H.-H. Chin</span>, and D.-J. Deng*</div>
+                    <div class="paper-venue">IEEE Systems Journal, Vol. 8, No. 1, pp. 225–234, Mar. 2014. (IF=4.9, Rank=22/109, 20.18%; JCR 2025, Operations Research &amp; Management Science)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">E-BEB: Enhanced Binary Exponential Backoff Algorithm for Multi-hop Wireless Ad-hoc Networks</div>
-                    <div class="paper-authors"><span class="highlight-me"> H.-H. Chin</span>, C. C. Lin, and D. J. Deng*</div>
-                    <div class="paper-venue">Wireless Personal Communications, Vol. 76, No. 2, pp. 193-207, May 2014. (第一作者) </div>
+                    <div class="paper-authors"><span class="highlight-me">H.-H. Chin</span>, C.-C. Lin, and D.-J. Deng*</div>
+                    <div class="paper-venue">Wireless Personal Communications, Vol. 76, No. 2, pp. 193–207, May 2014. (第一作者) (IF=1.9, Rank=96/127, 75.59%; JCR 2025, Telecommunications)</div>
                 </div>
-
-
-
-
-
             </div>
         </section>
 
@@ -370,146 +402,214 @@
             <h2>會議論文 Conference Papers</h2>
             <div class="paper-list">
                 <div class="paper-item">
-                    <div class="paper-title">Vision-Based Customized Area Personnel Detection for Tea Plantation Manage-ment</div>
-                    <div class="paper-authors">R. Han, L. Shu, S. Wang, S. Zang,<span class="highlight-me">H.-H. Chin</span>, D.-J. Deng</div>
-                    <div class="paper-venue">The 23rd IEEE International Conference on Industrial Informatics (IEEE INDIN 2025), Kunming, China, July 12-15, 2025.</div>
+                    <div class="paper-title">Federated Mutual Learning for Detection of Diverse-Frequency DDoS Attacks in Social Internet of Things</div>
+                    <div class="paper-authors">V. Juraska, Y.-C. Lee, W.-C. Chien, D.-J. Deng, and <span class="highlight-me">H.-H. Chin</span></div>
+                    <div class="paper-venue">The IEEE International Conference on Communications (ICC 2026), Glasgow, Scotland, UK, May 24–28, 2026.</div>
+                </div>
+
+                <div class="paper-item">
+                    <div class="paper-title">Generative-AI based Health Management System for CKD Patients</div>
+                    <div class="paper-authors">Y.-W. Chuang, Y.-T. Cheng, T.-M. Yu, R.-C. Chang, <span class="highlight-me">H.-H. Chin</span>, and D.-J. Deng</div>
+                    <div class="paper-venue">The 21st International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob 2025), Marrakech, Morocco, Oct. 20–22, 2025.</div>
+                </div>
+
+                <div class="paper-item">
+                    <div class="paper-title">Vision-Based Customized Area Personnel Detection for Tea Plantation Management</div>
+                    <div class="paper-authors">R. Han, L. Shu, S. Wang, S. Zang, <span class="highlight-me">H.-H. Chin</span>, and D.-J. Deng</div>
+                    <div class="paper-venue">The 23rd IEEE International Conference on Industrial Informatics (IEEE INDIN 2025), Kunming, China, July 12–15, 2025.</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Brief Analysis of False Data Injection Attacks Based on Two Data Modalities in IoTs-based SolarInsecticidal Lamps</div>
-                    <div class="paper-authors">Q. Su, L. Shu, Q. Zhao, X. Yang, Z. Jian, J. Fang,<span class="highlight-me">H.-H. Chin</span></div>
-                    <div class="paper-venue">The 22nd IEEE International Conference on Industrial Informatics (IEEE INDIN 2024), Beijing, China, August 17-20, 2024.</div>
+                    <div class="paper-authors">Q. Su, L. Shu, Q. Zhao, X. Yang, Z. Jian, J. Fang, and <span class="highlight-me">H.-H. Chin</span></div>
+                    <div class="paper-venue">The 22nd IEEE International Conference on Industrial Informatics (IEEE INDIN 2024), Beijing, China, Aug. 17–20, 2024.</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">An Improved Meta Learning Approach for Optimizing Recipe Parameters for Semiconductor Process</div>
-                    <div class="paper-authors">Z.-Y. Chen, C.-C. Lin, K.-W. Lu,<span class="highlight-me">H.-H. Chin</span>, D.-J. Deng</div>
-                    <div class="paper-venue">The 49th Annual Conference of the IEEE Industrial Electronics Society (IEEE IECON 2023), Singapore, October 16-19, 2023.</div>
+                    <div class="paper-authors">Z.-Y. Chen, C.-C. Lin, K.-W. Lu, <span class="highlight-me">H.-H. Chin</span>, and D.-J. Deng</div>
+                    <div class="paper-venue">The 49th Annual Conference of the IEEE Industrial Electronics Society (IEEE IECON 2023), Singapore, Oct. 16–19, 2023.</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">An AoI-Guaranteed Sensor Data Collection Strategy for RIS-assisted UAV Communication System</div>
-                    <div class="paper-authors">B. Yang, Y. Yu, J. Li, T. Xu, D.-J. Deng,<span class="highlight-me">H.-H. Chin</span>,Y. Li</div>
-                    <div class="paper-venue">The 12th IEEE/CIC International Conference on Communications in China (IEEE ICCC 2023), Dalian, China, August 10-12, 2023.</div>
+                    <div class="paper-authors">B. Yang, Y. Yu, J. Li, T. Xu, D.-J. Deng, <span class="highlight-me">H.-H. Chin</span>, and Y. Li</div>
+                    <div class="paper-venue">The 12th IEEE/CIC International Conference on Communications in China (IEEE ICCC 2023), Dalian, China, Aug. 10–12, 2023.</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">5G Metaverse Campus Development: A Professional Skills Training System</div>
-                    <div class="paper-authors">J.-E. Huang,<span class="highlight-me">H.-H. Chin</span></div>
-                    <div class="paper-venue">Taiwan Academic Network and National Computer Symposium (TANET and NCS 2023), Taipei, Taiwan, November 1-3, 2023. (Best Paper Award)</div>
+                    <div class="paper-authors">J.-E. Huang and <span class="highlight-me">H.-H. Chin</span></div>
+                    <div class="paper-venue">Taiwan Academic Network and National Computer Symposium (TANET and NCS 2023), Taipei, Taiwan, Nov. 1–3, 2023. (Best Paper Award)</div>
                 </div>
 
                 <div class="paper-item">
                     <div class="paper-title">Fuzzy Surveillance Routing in Group-based Industrial Wireless Sensor Networks</div>
-                    <div class="paper-authors"><span class="highlight-me">H.-H. Chin</span>,W.-X. Lin, K.-W. Lu, C.-C. Lin</div>
-                    <div class="paper-venue">The 5th EAI International Conference on Smart Grid and Internet of Things (SGIoT 2021), Taichung, Taiwan, December 18-19, 2021. (Best Paper Award)</div>
+                    <div class="paper-authors"><span class="highlight-me">H.-H. Chin</span>, W.-X. Lin, K.-W. Lu, and C.-C. Lin</div>
+                    <div class="paper-venue">5th EAI International Conference on Smart Grid and Internet of Things (SGIoT 2021), Taichung, Taiwan, Dec. 18–19, 2021. (Best Paper Award)</div>
                 </div>
-
-
-
             </div>
         </section>
 
         <section id="projects">
-            <h2>國科會計畫 Research Projects</h2>
+            <h2>國科會／科技部研究計畫 Research Projects</h2>
             <div class="project-grid">
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>以生成式基礎模型驅動之 6G 行動網路切換管理</h3>
-                    <small style="color: #888;">國科會 NSTC 115-2221-E-167-052 • 2026/08 - 2027/07</small>
+                    <p style="margin: 10px 0; color: #555;">國科會專題研究計畫</p>
+                    <small style="color: #888;">國科會 NSTC 115-2221-E-167-052 • 2026/08/01 – 2027/07/31</small>
                 </div>
 
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>生成式AI結合甲摺鏡影像於EECP之療效評估</h3>
-                    <small style="color: #888;">國科會 NSTC 115-2622-E-167-012 • 2026/06 - 2027/05</small>
+                    <p style="margin: 10px 0; color: #555;">國科會產學合作計畫（個別型）</p>
+                    <small style="color: #888;">國科會 NSTC 115-2622-E-167-012 • 2026/06/01 – 2027/05/31</small>
                 </div>
 
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
-                    <h3>5G專網於智慧醫療的應用:以EECP療程為例</h3>
-                    <small style="color: #888;">國科會 NSTC • 2024/08 - 2026/07</small>
+                    <h3>5G專網於智慧醫療的應用：以EECP療程為例</h3>
+                    <p style="margin: 10px 0; color: #555;">國科會專題研究計畫（二年期）</p>
+                    <small style="color: #888;">國科會 NSTC • 2024/08/01 – 2026/07/31</small>
                 </div>
 
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>模因演算法於動態社交網路中檢測分層與重疊社群架構之研究</h3>
-                    <small style="color: #888;">國科會 NSTC • 2023/08 - 2024/07</small>
+                    <p style="margin: 10px 0; color: #555;">國科會專題研究計畫</p>
+                    <small style="color: #888;">國科會 NSTC • 2023/08/01 – 2024/07/31</small>
                 </div>
 
-                 <div class="project-card">
+                <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>Dynamic Energy-efficient Routing for stream video in Group-based Industrial Wireless Sensor Networks</h3>
-                    <small style="color: #888;">國科會 NSTC • 2022/08 - 2023/07</small>
+                    <p style="margin: 10px 0; color: #555;">科技部專題研究計畫</p>
+                    <small style="color: #888;">科技部 MOST • 2022/08/01 – 2023/07/31</small>
+                </div>
+
+                <div class="project-card">
+                    <span class="role-tag">計畫主持人 (PI)</span>
+                    <h3>補助國內大專院校購置「台灣經濟新報」資料庫專案</h3>
+                    <p style="margin: 10px 0; color: #555;">國科會（圖書購置／資料庫專案）</p>
+                    <small style="color: #888;">2026/01/01 – 2026/12/31</small>
+                </div>
+
+                <div class="project-card">
+                    <span class="role-tag">計畫主持人 (PI)</span>
+                    <h3>補助國內大專院校購置「台灣經濟新報」資料庫專案</h3>
+                    <p style="margin: 10px 0; color: #555;">國科會（圖書購置／資料庫專案）</p>
+                    <small style="color: #888;">2025/01/01 – 2025/12/31</small>
+                </div>
+
+                <div class="project-card">
+                    <span class="role-tag">計畫主持人 (PI)</span>
+                    <h3>補助國內大專院校購置「台灣經濟新報」資料庫專案</h3>
+                    <p style="margin: 10px 0; color: #555;">國科會（圖書購置／資料庫專案）</p>
+                    <small style="color: #888;">2024/01/01 – 2024/12/31</small>
                 </div>
             </div>
-        </section>
 
-        <section id="projects">
             <h2>產學合作計畫 Research Projects</h2>
             <div class="project-grid">
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
-                    <h3>建置職訓數位人才實作場域設計與規劃架構委託</h3>
+                    <h3>實體人工智慧（Physical AI）應用於職業訓練系統之案例研究</h3>
                     <p style="margin: 10px 0; color: #555;">
-                        委託單位:工業技術研究院
+                        合作單位：工業技術研究院
                     </p>
-                    <small style="color: #888;">EA-GP-114-001 • 2025/11 - 2025/12</small>
+                    <small style="color: #888;">2026/11/04 – 2026/12/20</small>
                 </div>
 
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
-                    <h3>農作物（草莓）之 Line平台生成式AI辨識系統</h3>
+                    <h3>自行車檢測與合規 AI 智慧客服應用精進暨系統維運技術服務</h3>
                     <p style="margin: 10px 0; color: #555;">
-                        委託單位:工業技術研究院
+                        合作單位：自行車暨健康科技工業研究發展中心
                     </p>
-                    <small style="color: #888;">EA-GP-113-011 • 2025/02 - 2025/12</small>
+                    <small style="color: #888;">2026/11/11 – 2026/12/10</small>
+                </div>
+
+                <div class="project-card">
+                    <span class="role-tag">計畫主持人 (PI)</span>
+                    <h3>多模態技術需求盤點與專利分析</h3>
+                    <p style="margin: 10px 0; color: #555;">
+                        合作單位：資訊工業策進會
+                    </p>
+                    <small style="color: #888;">2026/05/26 – 2026/08/31</small>
+                </div>
+
+                <div class="project-card">
+                    <span class="role-tag">計畫主持人 (PI)</span>
+                    <h3>基於生成式AI的草莓溫室種植管理系統</h3>
+                    <p style="margin: 10px 0; color: #555;">
+                        合作單位：工業技術研究院
+                    </p>
+                    <small style="color: #888;">2026/01/01 – 2026/12/31</small>
+                </div>
+
+                <div class="project-card">
+                    <span class="role-tag">計畫主持人 (PI)</span>
+                    <h3>建置職訓數位人才實作場域設計與規劃架構</h3>
+                    <p style="margin: 10px 0; color: #555;">
+                        合作單位：工業技術研究院
+                    </p>
+                    <small style="color: #888;">EA-GP-114-001 • 2025/10/15 – 2025/12/15</small>
+                </div>
+
+                <div class="project-card">
+                    <span class="role-tag">計畫主持人 (PI)</span>
+                    <h3>農作物（草莓）之 Line平台 生成式AI辨識系統</h3>
+                    <p style="margin: 10px 0; color: #555;">
+                        合作單位：工業技術研究院
+                    </p>
+                    <small style="color: #888;">EA-GP-113-011 • 2025/02/01 – 2025/12/31</small>
                 </div>
 
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>供應鏈風險預測與應對策略之研究計畫</h3>
                     <p style="margin: 10px 0; color: #555;">
-                        委託單位:資訊工業策進會
+                        合作單位：資訊工業策進會
                     </p>
-                    <small style="color: #888;">EA-GP-113-007 • 2025/03 - 2025/11</small>
+                    <small style="color: #888;">EA-GP-113-007 • 2025/03/01 – 2025/11/30</small>
                 </div>
 
-                 <div class="project-card">
+                <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>整合5G元宇宙與生成式AI之指導系統開發</h3>
                     <p style="margin: 10px 0; color: #555;">
-                        委託單位:工業技術研究院
+                        合作單位：工業技術研究院
                     </p>
-                    <small style="color: #888;">EA-GP-112-009 • 2024/05 - 2024/11</small>
+                    <small style="color: #888;">EA-GP-112-009 • 2024/05/01 – 2024/11/30</small>
                 </div>
 
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>5G專網於智慧化種植管理系統之應用研究</h3>
                     <p style="margin: 10px 0; color: #555;">
-                        委託單位:工業技術研究院
+                        合作單位：工業技術研究院
                     </p>
-                    <small style="color: #888;">EA-GP-112-008 • 2024/05 - 2024/12</small>
+                    <small style="color: #888;">EA-GP-112-008 • 2024/05/01 – 2024/12/31</small>
                 </div>
 
                 <div class="project-card">
                     <span class="role-tag">計畫主持人 (PI)</span>
                     <h3>供應鏈問題前瞻解決方法</h3>
                     <p style="margin: 10px 0; color: #555;">
-                        委託單位:資訊工業策進會
+                        合作單位：資訊工業策進會
                     </p>
-                    <small style="color: #888;">EA-GP-112-007 • 2024/03 - 2024/11</small>
+                    <small style="color: #888;">EA-GP-112-007 • 2024/03/01 – 2024/11/30</small>
                 </div>
-
             </div>
         </section>
 
     </main>
 
     <footer>
-        &copy; 2025 Hui-Hsin Chin. <br>
-        Last Updated: 2025/11/23
+        &copy; 2026 Hui-Hsin Chin. <br>
+        Last Updated: 2026/12/28
     </footer>
 
     <script>
@@ -520,7 +620,7 @@
                     entry.target.classList.add('visible');
                 }
             });
-        }, { threshold: 0.1 });
+        }, { threshold: 0.05 });
 
         document.querySelectorAll('section').forEach(section => {
             observer.observe(section);
